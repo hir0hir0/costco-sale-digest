@@ -18,9 +18,9 @@
     "家電・雑貨",
     "その他"
   ],
-  "generated_at": "2026-12-16T00:52:27+09:00",
+  "generated_at": "2026-12-16T18:40:02+09:00",
   "hidden_no_price": 163,
-  "hidden_stale": 1111,
+  "hidden_stale": 1102,
   "offers": [
     {
       "category": "その他",
@@ -1617,6 +1617,40 @@
       "warehouse": "all"
     },
     {
+      "category": "野菜・果物",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-09-08",
+      "history": [
+        {
+          "on": "2026-09-26",
+          "price": 1498
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h0b/hcc/504240681746462.png",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "86821",
+      "key": "no:86821",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 1498,
+      "name": "CASA DO PAO フルーツパネトーネ 908g",
+      "note": "",
+      "prev_price": null,
+      "price": 1498,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「今週の新商品をご紹介 / New Items」",
+      "source_url": "",
+      "starts_on": "2026-09-08",
+      "warehouse": "all"
+    },
+    {
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
@@ -2167,9 +2201,9 @@
       "item_no": "29267",
       "key": "no:29267",
       "kind": "sale",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-16",
       "lowest": 1598,
-      "name": "Disney ビブスター 使い捨てエプロン 60枚入",
+      "name": "Disney ビブスター 使い捨てエプロン 60枚入り",
       "note": "",
       "prev_price": null,
       "price": 1598,
@@ -5655,6 +5689,44 @@
       "warehouse": "all"
     },
     {
+      "category": "お菓子",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 1400,
+      "discount_rate": 0.2,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-09-14",
+      "history": [
+        {
+          "on": "2026-07-20",
+          "price": 5580
+        },
+        {
+          "on": "2026-08-03",
+          "price": 5598
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h5a/h99/431746273574942.jpg",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "1502206",
+      "key": "no:1502206",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 5580,
+      "name": "Orgain オーガニックプロテイン スーパーフードミックス チョコレートファッジ風味 1.2kg",
+      "note": "",
+      "prev_price": 5580,
+      "price": 5598,
+      "regular_price": 6998,
+      "source": "mail",
+      "source_label": "メール「REGZA Brand Week」",
+      "source_url": "",
+      "starts_on": "2026-09-14",
+      "warehouse": "all"
+    },
+    {
       "category": "日用品",
       "confidence": 0.8,
       "days_left": null,
@@ -6684,6 +6756,40 @@
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
+      "discount": 690,
+      "discount_rate": 0.21,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 2598
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hd0/hae/398465681948702.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "26114",
+      "key": "no:26114",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 2598,
+      "name": "STARBUCKS オリガミ ホリデーシーズンブレンド 20個",
+      "note": "",
+      "prev_price": null,
+      "price": 2598,
+      "regular_price": 3288,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
       "discount": 2000,
       "discount_rate": 0.1,
       "drop": 2000,
@@ -6750,6 +6856,44 @@
       "source_label": "メール「今年最後の贅沢美容ケア / Year End Self Care」",
       "source_url": "",
       "starts_on": "2026-12-14",
+      "warehouse": "all"
+    },
+    {
+      "category": "家具・寝具",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 35000,
+      "discount_rate": 0.25,
+      "drop": 8000,
+      "ends_on": "",
+      "first_seen": "2026-10-05",
+      "history": [
+        {
+          "on": "2026-10-06",
+          "price": 112800
+        },
+        {
+          "on": "2026-12-16",
+          "price": 104800
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hbe/hd0/436180816986142.jpg",
+      "is_lowest": true,
+      "is_new": false,
+      "item_no": "71952",
+      "key": "no:71952",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 104800,
+      "name": "SWIFT HORSE 2 折り畳み 電動アシスト マウンテンバイク ホワイト / ブラック各色",
+      "note": "",
+      "prev_price": 112800,
+      "price": 104800,
+      "regular_price": 139800,
+      "source": "mail",
+      "source_label": "メール「コストコオンライン大感謝祭 開催中/ Member Appreciation Days」",
+      "source_url": "",
+      "starts_on": "2026-10-05",
       "warehouse": "all"
     },
     {
@@ -6864,6 +7008,44 @@
       "source_label": "メール「Black Friday / ブラックフライデー」",
       "source_url": "",
       "starts_on": "2026-11-25",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": 540,
+      "ends_on": "",
+      "first_seen": "2026-10-03",
+      "history": [
+        {
+          "on": "2026-10-24",
+          "price": 1538
+        },
+        {
+          "on": "2026-12-16",
+          "price": 998
+        }
+      ],
+      "image_src": "https://www.costco.co.jp/medias/sys_master/images/hb5/h1d/503103919849502.webp",
+      "is_lowest": true,
+      "is_new": false,
+      "item_no": "86417",
+      "key": "no:86417",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 998,
+      "name": "Saronno パネトーネ 750g",
+      "note": "",
+      "prev_price": 1538,
+      "price": 998,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「オンラインで出会える限定セレクション」",
+      "source_url": "",
+      "starts_on": "2026-10-03",
       "warehouse": "all"
     },
     {
@@ -7417,29 +7599,33 @@
       "confidence": 0.8,
       "days_left": null,
       "discount": 1000,
-      "discount_rate": 0.185,
-      "drop": null,
+      "discount_rate": 0.189,
+      "drop": 100,
       "ends_on": "",
       "first_seen": "2026-08-07",
       "history": [
         {
           "on": "2026-08-07",
           "price": 4398
+        },
+        {
+          "on": "2026-12-16",
+          "price": 4298
         }
       ],
       "image_src": "https://www.costco.co.jp/medias/sys_master/images/h86/h02/262322849415198.webp",
-      "is_lowest": false,
+      "is_lowest": true,
       "is_new": false,
       "item_no": "58058",
       "key": "no:58058",
       "kind": "sale",
-      "last_seen": "2026-11-27",
-      "lowest": 4398,
+      "last_seen": "2026-12-16",
+      "lowest": 4298,
       "name": "TBC ビューティダイエットプロテイン 32食 各種",
       "note": "",
-      "prev_price": null,
-      "price": 4398,
-      "regular_price": 5398,
+      "prev_price": 4398,
+      "price": 4298,
+      "regular_price": 5298,
       "source": "mail",
       "source_label": "メール「まとめ買いでずっとキレイ / KEEP CLEAN」",
       "source_url": "",
@@ -7864,6 +8050,40 @@
       "source_label": "メール「ホリデー特別割引 / Holiday Savings」",
       "source_url": "",
       "starts_on": "2026-12-04",
+      "warehouse": "all"
+    },
+    {
+      "category": "お菓子",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 460,
+      "discount_rate": 0.17,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 2238
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h00/h23/525662756995102.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "89994",
+      "key": "no:89994",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 2238,
+      "name": "UHA グミサプリ ビタミンC&D 200粒",
+      "note": "",
+      "prev_price": null,
+      "price": 2238,
+      "regular_price": 2698,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
       "warehouse": "all"
     },
     {
@@ -11061,6 +11281,40 @@
       "warehouse": "all"
     },
     {
+      "category": "衣料品",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 800,
+      "discount_rate": 0.211,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 2998
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hf6/hcc/312396988842014.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "32706",
+      "key": "no:32706",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 2998,
+      "name": "カルバンクライン メンズ ストレッチボクサー 3枚組",
+      "note": "",
+      "prev_price": null,
+      "price": 2998,
+      "regular_price": 3798,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
@@ -11382,6 +11636,40 @@
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 9499
+        }
+      ],
+      "image_src": "",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "100206",
+      "key": "no:100206",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 9499,
+      "name": "キャロルツリー 150cm オーナメント52個セット(レッド・ゴールド)",
+      "note": "",
+      "prev_price": null,
+      "price": 9499,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
       "discount": 300,
       "discount_rate": 0.203,
       "drop": null,
@@ -11482,6 +11770,40 @@
       "source_label": "メール「Black Friday / ブラックフライデー」",
       "source_url": "",
       "starts_on": "2026-11-23",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-10-23",
+      "history": [
+        {
+          "on": "2026-10-24",
+          "price": 7800
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hed/h85/294812442099742.jpg",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "69763",
+      "key": "no:69763",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 7800,
+      "name": "クリスマスツリーアレンジメント 55cm",
+      "note": "",
+      "prev_price": null,
+      "price": 7800,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「クリスマスの準備はコストコオンラインで / Christmas Prep」",
+      "source_url": "",
+      "starts_on": "2026-10-23",
       "warehouse": "all"
     },
     {
@@ -11975,6 +12297,44 @@
       "category": "衣料品",
       "confidence": 0.8,
       "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": 1321,
+      "ends_on": "",
+      "first_seen": "2026-09-25",
+      "history": [
+        {
+          "on": "2026-09-26",
+          "price": 4298
+        },
+        {
+          "on": "2026-12-16",
+          "price": 2977
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h0b/hcc/504240681746462.png",
+      "is_lowest": true,
+      "is_new": false,
+      "item_no": "89331",
+      "key": "no:89331",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 2977,
+      "name": "サンリオ キッズコスメ アドベントカレンダー",
+      "note": "",
+      "prev_price": 4298,
+      "price": 2977,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「週末のお買得商品 / Weekend Pick Up」",
+      "source_url": "",
+      "starts_on": "2026-09-25",
+      "warehouse": "all"
+    },
+    {
+      "category": "衣料品",
+      "confidence": 0.8,
+      "days_left": null,
       "discount": 1000,
       "discount_rate": 0.185,
       "drop": null,
@@ -12037,6 +12397,40 @@
       "source_label": "メール「Pre Pre-BLACK FRIDAY」",
       "source_url": "",
       "starts_on": "2026-11-11",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 498
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h80/ha1/521759734726686.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "2034323",
+      "key": "no:2034323",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 498,
+      "name": "サーティファイド ホリデーボウル 6個セット 各種",
+      "note": "",
+      "prev_price": null,
+      "price": 498,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
       "warehouse": "all"
     },
     {
@@ -12411,6 +12805,40 @@
       "source_label": "メール「Black Friday / ブラックフライデー」",
       "source_url": "",
       "starts_on": "2026-11-27",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-08-25",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 3997
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hd4/ha9/486377405874206.jpg",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "1929670",
+      "key": "no:1929670",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 3997,
+      "name": "ジムショア エルフスティッチ 約38cm",
+      "note": "",
+      "prev_price": null,
+      "price": 3997,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「今週の新商品をご紹介 / New Items」",
+      "source_url": "",
+      "starts_on": "2026-08-25",
       "warehouse": "all"
     },
     {
@@ -13068,6 +13496,40 @@
       "warehouse": "all"
     },
     {
+      "category": "宝飾・時計",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 1781,
+      "discount_rate": 0.471,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 1998
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hee/hd7/468324324868126.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "3227702",
+      "key": "no:3227702",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 1998,
+      "name": "ツヴィーゼルフォルテッサジャパン Vinos スパークリンググラス 4脚",
+      "note": "",
+      "prev_price": null,
+      "price": 1998,
+      "regular_price": 3779,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
@@ -13303,6 +13765,40 @@
       "source_label": "メール「Holiday Promotion」",
       "source_url": "",
       "starts_on": "2026-12-02",
+      "warehouse": "all"
+    },
+    {
+      "category": "衣料品",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 850,
+      "discount_rate": 0.202,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 3348
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hd3/h65/504280249827358.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "66117",
+      "key": "no:66117",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 3348,
+      "name": "ディッキーズ メンズ ラウンジ セット",
+      "note": "",
+      "prev_price": null,
+      "price": 3348,
+      "regular_price": 4198,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
       "warehouse": "all"
     },
     {
@@ -13884,6 +14380,44 @@
       "source_label": "メール「週末のお買得商品 / Weekend Pick Up」",
       "source_url": "",
       "starts_on": "2026-07-24",
+      "warehouse": "all"
+    },
+    {
+      "category": "日用品",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 360,
+      "discount_rate": 0.2,
+      "drop": 79,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-07-17",
+          "price": 1518
+        },
+        {
+          "on": "2026-12-16",
+          "price": 1439
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/h6b/hf7/379428176756766.jpg",
+      "is_lowest": true,
+      "is_new": true,
+      "item_no": "76839",
+      "key": "no:76839",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 1439,
+      "name": "ニュークレラップ 30cm x 50m 4本",
+      "note": "",
+      "prev_price": 1518,
+      "price": 1439,
+      "regular_price": 1799,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
       "warehouse": "all"
     },
     {
@@ -14975,6 +15509,10 @@
         {
           "on": "2026-11-17",
           "price": 1788
+        },
+        {
+          "on": "2026-12-16",
+          "price": 2298
         }
       ],
       "image_src": "http://www.costco.co.jp/medias/sys_master/images/h82/hd2/522060839551006.jpg",
@@ -14983,12 +15521,12 @@
       "item_no": "2054962",
       "key": "no:2054962",
       "kind": "sale",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-16",
       "lowest": 1788,
       "name": "ホリデークッション 各種",
       "note": "",
-      "prev_price": null,
-      "price": 1788,
+      "prev_price": 1788,
+      "price": 2298,
       "regular_price": 2298,
       "source": "mail",
       "source_label": "メール「Pre Black Friday / ブラックフライデー先行販売」",
@@ -16092,29 +16630,33 @@
       "category": "衣料品",
       "confidence": 0.8,
       "days_left": null,
-      "discount": 1000,
-      "discount_rate": 0.208,
-      "drop": null,
+      "discount": 1300,
+      "discount_rate": 0.271,
+      "drop": 300,
       "ends_on": "",
       "first_seen": "2026-09-05",
       "history": [
         {
           "on": "2026-11-19",
           "price": 3798
+        },
+        {
+          "on": "2026-12-16",
+          "price": 3498
         }
       ],
       "image_src": "http://www.costco.co.jp/medias/sys_master/images/hf1/hb9/467171783639070.jpg",
-      "is_lowest": false,
+      "is_lowest": true,
       "is_new": false,
       "item_no": "85700",
       "key": "no:85700",
       "kind": "sale",
-      "last_seen": "2026-12-09",
-      "lowest": 3798,
+      "last_seen": "2026-12-16",
+      "lowest": 3498,
       "name": "リーバイス レディース クラシックストレート ジーンズ",
       "note": "",
-      "prev_price": null,
-      "price": 3798,
+      "prev_price": 3798,
+      "price": 3498,
       "regular_price": 4798,
       "source": "mail",
       "source_label": "メール「オンラインで出会える限定セレクション」",
@@ -16642,6 +17184,74 @@
       "source_label": "メール「ハロウィンの準備を始めよう / Halloween Prep」",
       "source_url": "",
       "starts_on": "2026-08-26",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 300,
+      "discount_rate": 0.1,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 2698
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/he7/hc2/432975451947038.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "83116",
+      "key": "no:83116",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 2698,
+      "name": "北海道産ななつぼし 5kg",
+      "note": "",
+      "prev_price": null,
+      "price": 2698,
+      "regular_price": 2998,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 1758
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hc5/h61/399929435062302.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "81134",
+      "key": "no:81134",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 1758,
+      "name": "千年屋 しっとりなめらかおとなのばうむ。クリームブリュレ 16個入",
+      "note": "",
+      "prev_price": null,
+      "price": 1758,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
       "warehouse": "all"
     },
     {
@@ -18120,6 +18730,40 @@
       "category": "その他",
       "confidence": 0.8,
       "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-09-11",
+      "history": [
+        {
+          "on": "2026-09-12",
+          "price": 119800
+        }
+      ],
+      "image_src": "https://www.costco.co.jp/medias/sys_master/images/h87/h58/368300299288606.webp",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "1785051",
+      "key": "no:1785051",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 119800,
+      "name": "約274cm クリスマスツリー 電飾付",
+      "note": "",
+      "prev_price": null,
+      "price": 119800,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「Weekend Pick Up / 週末のおすすめ商品」",
+      "source_url": "",
+      "starts_on": "2026-09-11",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
       "discount": 200,
       "discount_rate": 0.083,
       "drop": 200,
@@ -18711,6 +19355,40 @@
       "warehouse": "all"
     },
     {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": 340,
+      "discount_rate": 0.203,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-12-16",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 1338
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/he8/hd6/202751198593054.jpg",
+      "is_lowest": false,
+      "is_new": true,
+      "item_no": "57648",
+      "key": "no:57648",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 1338,
+      "name": "貼れるレンジフードフィルター 4枚入",
+      "note": "",
+      "prev_price": null,
+      "price": 1338,
+      "regular_price": 1678,
+      "source": "mail",
+      "source_label": "メール「まだ間に合う!ホリデー準備 / Holiday Prep」",
+      "source_url": "",
+      "starts_on": "2026-12-16",
+      "warehouse": "all"
+    },
+    {
       "category": "パン・米・麺",
       "confidence": 0.8,
       "days_left": null,
@@ -18814,6 +19492,40 @@
       "source_label": "メール「Weekend Pick Up / 週末のおすすめ商品」",
       "source_url": "",
       "starts_on": "2026-09-04",
+      "warehouse": "all"
+    },
+    {
+      "category": "その他",
+      "confidence": 0.8,
+      "days_left": null,
+      "discount": null,
+      "discount_rate": null,
+      "drop": null,
+      "ends_on": "",
+      "first_seen": "2026-10-03",
+      "history": [
+        {
+          "on": "2026-12-16",
+          "price": 9997
+        }
+      ],
+      "image_src": "http://www.costco.co.jp/medias/sys_master/images/hbd/h4b/503104287571998.jpg",
+      "is_lowest": false,
+      "is_new": false,
+      "item_no": "1929741",
+      "key": "no:1929741",
+      "kind": "sale",
+      "last_seen": "2026-12-16",
+      "lowest": 9997,
+      "name": "雪の結晶 イルミネーション 120cm",
+      "note": "",
+      "prev_price": null,
+      "price": 9997,
+      "regular_price": null,
+      "source": "mail",
+      "source_label": "メール「オンラインで出会える限定セレクション」",
+      "source_url": "",
+      "starts_on": "2026-10-03",
       "warehouse": "all"
     },
     {
@@ -19015,9 +19727,9 @@
   "stats": {
     "coupon": 0,
     "ending_soon": 1,
-    "lowest": 105,
-    "sale": 532,
-    "total": 532
+    "lowest": 111,
+    "sale": 552,
+    "total": 552
   },
   "tagline": "セール・クーポン・値下がりを1ページで",
   "title": "コストコ 安売りまとめ",
